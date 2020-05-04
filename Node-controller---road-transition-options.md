@@ -6,7 +6,7 @@ How to use:
 1- click the Node control Button.
 2- click on any part of the segment to create a new node(crossing by default). OR click on an existing node.
 3- use the options in the node controller panel to modify the node.
-4- left click to close node control panel. left click again to exit the tool.
+4- right-click to close node control panel. right-click again to exit the tool.
 ![Untitled2](https://user-images.githubusercontent.com/26344691/81000875-8b5e6000-8e4f-11ea-8a99-8afc4f5a287a.png)
 
 Smooth corners:
