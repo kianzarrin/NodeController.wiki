@@ -32,6 +32,11 @@ As you can see from image above you have variety of choices of how 2 segments ca
   - if the two segments have different widths, This option bends the segment texture linearly to match the two segments. 
   - when two segments are connected at an angle, bend node is used at the corner.
   - bend node is also used when asymmetrical road changes direction.
+![Screenshot (976)](https://user-images.githubusercontent.com/26344691/81004072-7fc16800-8e54-11ea-8b0e-1c2ab901a27d.png)
+
+Traffic rules
+-
+relevant TMPE overlay is displayed ONLY for customized node (note that if you reset node to default settings it is removed from memory) and only relevant rules are displayed (u-turn, keep clear, crossing). When you select a node you can also conveniently modify TMPE rules.
 
 
 
