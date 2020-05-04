@@ -6,6 +6,7 @@ How to use:
 1- click the Node control Button.
 2- click on any part of the segment to create a new node(crossing by default). OR click on an existing node.
 3- use the options in the node controller panel to modify the node.
+4- left click to close node control panel. left click again to exit the tool.
 ![Untitled2](https://user-images.githubusercontent.com/26344691/81000875-8b5e6000-8e4f-11ea-8a99-8afc4f5a287a.png)
 
 Smooth corners:
@@ -36,8 +37,10 @@ As you can see from image above you have variety of choices of how 2 segments ca
 
 Traffic rules
 -
+![Screenshot (977)](https://user-images.githubusercontent.com/26344691/81004545-3aea0100-8e55-11ea-8444-d0751391d657.png)
 relevant TMPE overlay is displayed ONLY for customized node (note that if you reset node to default settings it is removed from memory) and only relevant rules are displayed (u-turn, keep clear, crossing). When you select a node you can also conveniently modify TMPE rules.
 
+Note that selecting different node types modifies default/Configurable TMPE traffic rules.
 
 
 
