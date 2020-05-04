@@ -1,5 +1,3 @@
-Node controller - road transition options.
--
 This mod gives you variety of options to control Road transitions. It also allows you to control corner offset in Junctions.
 
 How to use:
